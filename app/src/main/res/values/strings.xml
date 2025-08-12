@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">LaundryApps</string>
+    <string-array name="metodePembayaran">
+        <item>Pilih Metode Pembayaran</item>
+        <item>Cash</item>
+        <item>QRIS</item>
+    </string-array>
+
+    <string-array name="statusTransaksi">
+        <item>Baru</item>
+        <item>Diproses</item>
+        <item>Selesai</item>
+        <item>Diambil</item>
+    </string-array>
+
+
+</resources>

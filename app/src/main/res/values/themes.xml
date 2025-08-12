@@ -1,0 +1,10 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.LaundryApps" parent="Theme.AppCompat.Light.DarkActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">#3E6A8D</item>
+        <item name="colorPrimaryDark">#2C3C4C</item>
+        <item name="colorAccent">#0A6FD5</item>
+        <!-- Customize your theme here. -->
+    </style>
+</resources>
